@@ -58,6 +58,10 @@
   font-size: var(--txt-normal);
 }
 
+.flashcards-file > button {
+  font-size: var(--txt-normal);
+}
+
 .flashcards-shortcuts {
   margin: 0;
   font-size: var(--txt-medium);

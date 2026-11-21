@@ -137,7 +137,7 @@ function Flashcards() {
 
       <div className="flashcards-layout">
         <section className="flashcards-file" aria-label="Flashcard file">
-          <b>Flashcards File</b>
+          <b>Source</b>
           <select
             className="flashcards-select"
             id="flashcards-source"
@@ -216,7 +216,7 @@ function Flashcards() {
           {error && <p className="flashcards-error" role="alert">{error}</p>}
           {!error && hasCards && (
             <p className="flashcards-shortcuts">
-              Click the card or press E / Space to flip
+              Press the card, E, or space to flip
             </p>
           )}
         </section>
