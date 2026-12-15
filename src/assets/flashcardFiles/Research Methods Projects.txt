@@ -1,0 +1,22 @@
+Surveys question ~ G/R/Class year difference in positive experiences of third places
+Survey conceptualization ~ Physical setting used to relax for informal conversation
+Dimensions of survey's 'positive experience' ~ Community (Inviting/Isolated), Companionship (Connectedness/Insecurity), Conversation (Openness/Approachability)
+Survey hypotheses ~ (Made from own experiences) Minorities prefer on-campus academic spaces, white male off-campus night life, male/of color students prefer on-campus dining, Female/gender non-conf prefer off-campus cafes
+Survey sampling design ~ Stratified random, white & of color
+Survey collection ~ All in the evening, only females to the hill, conor always accompanied to the houses
+Survey response rates ~ 81/250, tended female, tended white, equalish age
+Survey methodological issues ~ Only collected at night, repeated some locations
+Survey operationalization ~ Index, question for each + & - dimension of positive experience
+Materials question ~ Change over time in published attitudes on altered third spaces
+Materials conceptualization ~ 3rd place - Physical student-accessible settings, not tied to any commitments, instead for purposeful exchange of ideas; Change - alterations in physical spaces, norms, or policy
+Materials operationalization ~ 1985-2026 by decade; IV: Time, Building, Type of Change; DV: Change in attitudes
+Materials IV/DV ~ IV: Time, Building, Type of Change; DV: Change in attitudes
+Materials sampling design ~ Target pop: Published student narratives about third places, UoA: HWS Herald articles + The Martini, Type of sample: purposive
+Materials coding scheme ~ (Att) Building, year, type of article; (Index) +/o/- response; (Analytic) Quotes
+Materials type of artifact ~ News media / individual accounts / analysis
+Ethnography conceptualization ~ Informal public, no barries to entry, gathering for the purpose of conversation
+Ethnography questions ~ Gender differences in use of lib/caf, Gender differences in arriving alone/together
+Ethnography sampling design ~ Target pop: HWS 3rd places, Purposive sample Caf & 1st floor lib
+Ethnography operationalization of interactions ~ Engagement, Comfortability, Device usage
+Ethnography codes ~ (Att) Location, Day, Time, Class breaks; (Index) (Interactions) Engagement, Comfortability, Device usage
+Ethnography methodological mistakes ~ Misgendered people, recoded b/c originally too quantitative, only white/hispanic/nonwhite

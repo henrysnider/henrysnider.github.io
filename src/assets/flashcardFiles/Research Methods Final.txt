@@ -1,0 +1,113 @@
+Surveys question ~ G/R/Class year difference in positive experiences of third places
+Survey conceptualization ~ Physical setting used to relax for informal conversation
+Dimensions of survey's 'positive experience' ~ Community (Inviting/Isolated), Companionship (Connectedness/Insecurity), Conversation (Openness/Approachability)
+Survey hypotheses ~ (Made from own experiences) Minorities prefer on-campus academic spaces, white male off-campus night life, male/of color students prefer on-campus dining, Female/gender non-conf prefer off-campus cafes
+Survey sampling design ~ Stratified random, white & of color
+Survey collection ~ All in the evening, only females to the hill, conor always accompanied to the houses
+Survey response rates ~ 81/250, tended female, tended white, equalish age
+Survey methodological issues ~ Only collected at night, repeated some locations
+Survey operationalization ~ Index, question for each + & - dimension of positive experience
+Materials question ~ Change over time in published attitudes on altered third spaces
+Materials conceptualization ~ 3rd place - Physical student-accessible settings, not tied to any commitments, instead for purposeful exchange of ideas; Change - alterations in physical spaces, norms, or policy
+Materials operationalization ~ 1985-2026 by decade; IV: Time, Building, Type of Change; DV: Change in attitudes
+Materials IV/DV ~ IV: Time, Building, Type of Change; DV: Change in attitudes
+Materials sampling design ~ Target pop: Published student narratives about third places, UoA: HWS Herald articles + The Martini, Type of sample: purposive
+Materials coding scheme ~ (Att) Building, year, type of article; (Index) +/o/- response; (Analytic) Quotes
+Materials type of artifact ~ News media / individual accounts / analysis
+Ethnography conceptualization ~ Informal public, no barries to entry, gathering for the purpose of conversation
+Ethnography questions ~ Gender differences in use of lib/caf, Gender differences in arriving alone/together
+Ethnography sampling design ~ Target pop: HWS 3rd places, Purposive sample Caf & 1st floor lib
+Ethnography operationalization of interactions ~ Engagement, Comfortability, Device usage
+Ethnography codes ~ (Att) Location, Day, Time, Class breaks; (Index) (Interactions) Engagement, Comfortability, Device usage
+Ethnography methodological mistakes ~ Misgendered people, recoded b/c originally too quantitative, only white/hispanic/nonwhiteFive methods ~ Ethnography, Interviews, Surveys, Experiments, Materials-Based
+Requirements of ethnographic roles ~ CP - Resemble subjects; PO - Acceptance & Rapport; CO - Public setting or reason to be there; O - Gatekeeper & ability to blend in
+Types of ethnography ~ Realist (descriptive), confessional (reflexive), and advocacy
+Types of interview ~ Informal, Oral (individual's story; often biased), Life-History, Cognitive (thought process)
+Pros/Cons of ethnography ~ Very internally valid but not very externally valid (not generalizable); gain *empathetic* understanding of subjects
+Pros/Cons of interviews ~ Very internally but not externally valid; deep understanding of attitudes but not necessarily behaviors, and respondents might not know how to respond (e.g. moral decisionmaking)
+Strengths of surveys ~ Breadth of topics, comparisons (group or time), generalizability (stats)
+Weaknesses of surveys ~ Error (nonresponse, measurement [e.g. leading questions], coverage, sampling), response rates (limits generalizability) 
+Survey modes of administration/types ~ Face-to-Face, Telephone, Mail, Online, Mixed-Mode
+Key features of experiments ~ I.V. manipulation, Random assignment, control other factors
+Pros/Cons of experiments ~ Prove causality, test theory, get mechanistic detail; BUT reproducibility is tough and less external validity (less realness)
+Types of experiments ~ Lab, Field, Naturalistic, Population-based survey
+Pros/Cons of surveys ~  Breadth of topics, comparisons, generalizability; BUT error (nonresponse, measurement, coverage, sampling), response rates
+Types of materials-based research ~ Historical-Comparative, content analysis (quantitative & critical), quantitative
+Types of content analysis in materials-based ~ quantitative & critical
+Reasons for materials-based ~ Macro focus, Old events, people's blind spots, otherwise impossible ($) research
+Pros/Cons of materials-based ~ Good for macro focus, old events, people's blind spots, otherwise impossible ($) research; BUT barriers to access, distance/non-realness of materials, consent & privacy concerns
+Dimensions ~ Different angles of a complex concept
+Variable Indicator ~ The different values a variable can have
+Is it okay to use someone else's conceptualization? ~ No, because will always be context-dependent
+Reductionism fallacy ~ Analyzing micro data and making macro conclusions
+Interval (# type) ~ Has no true zero (e.g. time)
+Ratio (# type) ~ Has a true zero (e.g. weight)
+Response categories must be ~ Exhastive & mutually exclusive
+2000 Election (Bush & Gore) ~ Bush said count complete chads only (Reliability), Gore said count all (Validity)
+2004 Election (Bush & Kerry) ~ Bush says border stronger (more security), Kerry says weaker (more crossings). Conceptualization->results
+Conceptualization->results example ~ 2004 Election (Bush & Kerry)
+Murray 'Losing Ground' ~ Didn't control inflation, GDP counfound. Operationalization->results
+Operationalization->results example ~ Murray 'Losing Ground'
+Tests for reliability/robustness ~ split-half (seem if other parts correlate), test-retest (time difference), pilot testing (preliminary sample)
+Types of validity ~ Face, Criterion (concurrent & predictive), Content (concept dimensions -> measures), Construct (convergent & discriminant)
+Types of criterion validity ~ concurrent & predictive
+Types of construct validity ~ convergent & discriminant
+Content vs. construct validity ~ Content is concept dimensions->measures, construct is connection to underlying factor
+Predictive vs. concurrent validity ~ Concurrent is with preexisting measure of concept, predictive is theory-based
+Convergent vs. discriminant validity ~ Items correlate together vs. don't correlate when shouldn't
+External validity factors ~ Representativeness & realness
+Benefits of collapsing concept concepts ~ Avoid individual biases and simplify analysis
+Reasons for mixed-mode surveys ~ new/different data, assess quality/bias, eliminate undercoverage, increase response rates
+Survey paradata ~ data about the process and setting in which the survey was administered
+Response biases for surveys ~ Social desireability, acquiesence, response fix
+Survey response types ~ Closed-Ended: Dichotomous (y/n), rating scale (e.g. Likert; 4 categories), ranking items
+Scale vs. Index ~ Scale has intensity structure & averaged, Index all-same & summed
+Characteristics of good questions ~ Clear & simple, precise, exercise caution, avoid leading questions
+Possible criteria for nonrandom sample ~ Access/quality of data, typicality, extremity, importance, deviance, contrasting outcomes, key differences, past experience & intuition
+Benefit of sequential sampling ~ Access hidden populations
+Probability design definition ~ Known relationship (prob.) between sample elt's and population elt's. *Not* necessarily equal, but known
+Non-Prob. design definition ~ No known relationship between pop. & sample elt's
+Types of non-prob samples ~ Convenience, purposive, sequential, snowball
+Types of prob. samples ~ Simple random, systematic random, cluster, stratified random
+What is sampling ~ Deciding which and how many elements will represent the population
+Criteria for sampling design ~ representativeness & generalizability
+Typology definition ~ Qualitative compound measure, can be used as IV not DV, create w/ table cells
+What makes coding difficult ~ Complex concepts/ambiguity, and size of materials
+Descriptive vs. injunctive norms ~ typical actions vs. approval
+Three ethical principles ~ Respect, Beneficence, Justice
+Respect; applications & things at stake ~ Voluntary participation, truth to subjects, privacy; generalizability, validity, truthfulness of findings
+Beneficence; applications & things at stake ~ Minimize harm; pursuit of knowledge
+Justice; applications & things at stake ~ Fair distribution of harms & benefits of research; pursuit of knowledge (esp. social problems)
+Ethical concerns with materials-based ~ Privacy & consent
+Monson 2.0 conceptualization ~ Free-rider (taking unfair advantage of others' work), Leadership (galvanizing & grounding)
+Monson 2.0 operationalization ~ Free-rider (2+ peers identified willful significant non-participation), Leadership (types: ensemble, clear leader, leadership failure)
+Ecological fallacy ~ Risk of switching units of analysis; typically saying environment->individual experiences
+Considerations for good questions ~ Social importance, scientific relevance, feaseability
+Level of abstraction ~ Macro (state/pop.-level), Meso (groups/organizations), Micro (individuals/interactions)
+Macro/Meso/Micro ~ Level of abstraction of theory
+Purpose of theory ~ Describe ("thick" description, understand a known phenomenon), explain (test theory's predictions; rarer), explore (theory->specific questions)
+Describe/Explain/Explore ~ purpose of theory
+Use of theory ~ Inductive (research/data->theory), Deductive (theory->research)
+Inductive/Deductive ~ Use of theory
+Attributes of most theories ~ Generalizable, falsifiable, probabalistic (not absolute)
+Types of relationships between concepts? ~ +/-, mediation (link), moderation (relationship impacted), spuriousness (mutual cause)
+Epistemology ~ Creation of knowledge
+Ontology ~ Nature of reality (objective truth exist?)
+Purpose of paradigms ~ A set of assumptions about social reality's definition; guides what to look at and how to explain things
+Example paradigms ~ Structural functionalism (macro, stabilizes?), conflict (macro, advantaged groups?), rational choice (all, max net benefit?), symbolic interactionism (micro, how in interactions?)
+Three types of hypothesis? ~ difference, association, cause
+Ways variables and concepts exchange ~ conceptualization and operationalization
+What defines empirical observation? ~ It is systematic, conscious, deliberate, and recorded, and it gets connected to logic and/or prior knowledge
+What defines social scientific inquiry ~ Empirical observation and peer review
+Types of reflexivity ~ 1) researcher self-exposes, 2) bring in subjects, 3) researcher self-analyses
+Wheel of science ~ Theory -> Hypotheses -> Empirical data -> Observed patterns
+Possible outcomes from elaboration model ~ Replication (Same 0-order correlation), Explanation (0-order disappears/insig. & test v. is antecedent to IV), Mediation (0-order disappears/insig. & test v. happens between IV and DV), Moderation (0-order disappears/insig. for *some* conditions of test v.)
+Requirements for causality ~ Correlation, time-order, nonspurious relationship
+Anonymity vs. Confidentiality ~ Anonymous can't be identified even by research team; confidential is only in publication
+Interview sampling techniques ~ Purposive sampling & snowball sampling (most importantly, *not* random)
+Respondent vs Informant ~ Both interviewees; respondents are ordinary people, informants have some special knowledge due to their social location &/or professional position
+Four major elements of field notes ~ Description, inferences, own reactions, initial analysis
+Tips for good interviews ~ Probe, do analysis yourself, open-ended questions, interrogate everything, order questions, don't judge participants, play dumb
+Grounded theory approach ~ Inductive, develops theory based on data (researcher's experiences & observations)
+Extended case study approach ~ Deductive, theory guides to field site/case, then data used to modify existing theory
+Steps of hypothesis construction ~ Operationalize, specify context, specify expectations (relations, magnitudes & compilations)
