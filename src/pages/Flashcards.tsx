@@ -4,7 +4,7 @@ import FlashcardsModel from '../flashcards/FlashcardsModel.ts';
 import '../styles/flashcards.css';
 
 const builtInFlashcards = import.meta.glob<string>(
-  '../assets/flashcardFiles/*.txt',
+  '../flashcards/cards/*.txt',
   { eager: true, query: '?raw', import: 'default' },
 );
 
