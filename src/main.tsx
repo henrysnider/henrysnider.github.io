@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { Routes, Route } from 'react-router'
 import { BrowserRouter } from 'react-router-dom'
 import type { ComponentType } from 'react'
-import HeaderMenu from './HeaderMenu.tsx'
+import HeaderMenu from './components/HeaderMenu.tsx'
 import E404 from './pages/404.tsx'
 import './styles/style.css'
 
