@@ -1,0 +1,22 @@
+.centerText {
+    width: 100%;
+    padding: 2.5%;
+    position: absolute;
+    top: var(--header-height);
+    font-size: var(--txt-large);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.centerText-title {
+    min-height: var(--txt-large);
+    display: block;
+}
+
+.centerText-line {
+    padding: 2.5%;
+    font-size: var(--txt-medium);
+}
