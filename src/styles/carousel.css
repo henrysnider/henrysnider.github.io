@@ -50,8 +50,6 @@
     border-width: 1px;
     border-style: solid;
     cursor: pointer;
-    opacity: 0;
-    transition: opacity 300ms ease-in-out;
 }
 
 .previous {
@@ -60,19 +58,4 @@
 
 .next {
     right: 0.5rem;
-}
-
-.carousel:hover .arrow {
-    opacity: 1;
-}
-
-.arrow:focus-visible {
-    outline: 2px solid white;
-    outline-offset: 2px;
-}
-
-@media (hover: none) {
-    .arrow {
-        opacity: 1;
-    }
 }
