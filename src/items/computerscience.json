@@ -5,9 +5,17 @@
         {
             "title": "Coursework",
             "bullets": [
-                "Software Development",
-                "Computer Architecture",
-                "Intermediate Programming"
+                "Software Development (I.P.)",
+                "Computer Architecture (A)",
+                "Intermediate Programming (A+)"
+            ]
+        },
+        {
+            "title": "Tools",
+            "bullets": [
+                "Java, JavaScript, TypeScript",
+                "JavaFX, NodeJS, React, Vite",
+                "Git & GitHub"
             ]
         }
     ]
