@@ -44,7 +44,7 @@
 }
 
 .item-description {
-    font-size: var(--txt-normal);
+    font-size: var(--txt-small);
 }
 
 .item-header {
