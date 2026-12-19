@@ -59,7 +59,8 @@ function Item({ url }: { url: string }) {
                     </div>
                     <div className="item-component item-bullets">
                         
-                        {item.bullets.map((bullet) => (
+                        {item.bullets.map((bullet, index) => (
+                            <>
                             <span>
                                 {bullet.title && <strong className="bullet-title">{bullet.title}</strong>}
                                 {bullet.bullets && (
@@ -70,6 +71,8 @@ function Item({ url }: { url: string }) {
                                     </ul>
                                 )}
                             </span>
+                            {index < item.bullets.length - 1 && <br />}
+                            </>
                         ))}
                     </div>
                     {mediaItems.length > 0 && (
