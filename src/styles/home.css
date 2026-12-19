@@ -1,6 +1,5 @@
 .centerText {
     width: 100%;
-    padding: 2.5%;
     position: absolute;
     top: var(--header-height);
     font-size: var(--txt-large);
@@ -12,11 +11,12 @@
 }
 
 .centerText-title {
+    padding: 2% 1% 2% 1%;
     min-height: var(--txt-large);
     display: block;
 }
 
 .centerText-line {
-    padding: 2.5%;
+    padding: 0% 2.5%;
     font-size: var(--txt-medium);
 }

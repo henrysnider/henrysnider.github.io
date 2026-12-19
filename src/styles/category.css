@@ -1,0 +1,73 @@
+.category {
+    width: 100%;
+}
+
+.item {
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 1%;
+    padding-right: 2%;
+    box-sizing: border-box;
+    height: 50vh;
+}
+
+.item-divider {
+    width: 90%;
+    height: 0;
+    border: 0;
+    border-top: 1px solid black;
+}
+
+.category-divider {
+    border-top: 1.5px solid black;
+}
+
+.item-component {
+    flex: 1 1 0;
+    height: 100%;
+    min-width: 0;
+    display: block;
+}
+
+.item > .carousel {
+    align-self: stretch;
+    flex: 0 1 40%;
+    height: 100%;
+    min-width: 0;
+    width: auto;
+}
+
+.item-title {
+    font-size: var(--txt-large);
+}
+
+.item-description {
+    font-size: var(--txt-normal);
+}
+
+.item-header {
+    flex: 0 1 20%;
+    width: auto;
+    margin-right: 1%;
+}
+
+.item-bullets {
+    font-size: var(--txt-small);
+    list-style-position: inside;
+    text-align: left;
+    flex: 0 1 40%;
+    width: auto;
+    margin-right: 1%;
+}
+
+.bullet-title {
+    font-size: var(--txt-small);
+    margin: 0%;
+}
+
+.item-bullets ul {
+    margin: 0%;
+    padding-left: 1em;
+}

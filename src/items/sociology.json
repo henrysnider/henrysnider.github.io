@@ -1,0 +1,27 @@
+{
+    "title": "Sociology, B.A.",
+    "description": "4.15 GPA, interested in community and other stuff lorem et ipsum etc etc",
+    "bullets": [
+        {
+            "title": "Coursework",
+            "bullets": [
+                "Data Analysis (A+)",
+                "Research Methods (A)",
+                "Sociological Theory (A+)"
+            ]
+        }
+    ],
+    "media": [
+        {
+            "type": "image",
+            "src": "sociology.png",
+            "alt": "Sociology"
+        },
+        {
+            "type": "image",
+            "src": "japan.jpg",
+            "alt": "Japan",
+            "description": "This is a photo of sociology. All of the photo dwad wad a dw ad awd aw daw "
+        }
+    ]
+}

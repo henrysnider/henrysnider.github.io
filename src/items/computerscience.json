@@ -1,0 +1,14 @@
+{
+    "title": "Computer Science, B.A.",
+    "description": "4.0 GPA, ilorem et ipsum etc etc",
+    "bullets": [
+        {
+            "title": "Coursework",
+            "bullets": [
+                "Software Development",
+                "Computer Architecture",
+                "Intermediate Programming"
+            ]
+        }
+    ]
+}
