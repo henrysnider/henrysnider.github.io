@@ -20,8 +20,7 @@ function Home() {
           I'm a Computer Science and Sociology double major, with a minor in Spanish and Hispanic Studies.<br/><br/> I'm passionate about software development, community, and the intersection between technology and the lives of individuals.
         </span>
 
-        <Category name="ACADEMICS" items={["sociology", "computerscience"]} />
-        <Category name="ACADEMICS" items={["sociology", "computerscience"]} />
+        <Category name="ACADEMICS" items={["sociology", "computerscience", "spanish"]} />
       </div>
     </main>
   );
