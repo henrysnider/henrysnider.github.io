@@ -13,9 +13,19 @@
         {
             "title": "Planned Applications",
             "bullets": [
-                "Seville Study Abroad, Fall 2027"
-                
+                "Spain Study Abroad, Fall '27",
+                "Hispanic-Focused Sociological Research"
             ]
+        }
+    ],
+    "media": [
+        {
+            "type": "pdf",
+            "src": "SLA 201 Family Tree.pdf",
+            "zoom": 1.5,
+            "page": 6,
+            "alt": "Family Tree Practice",
+            "description": "This is an exercise I made for the Spanish class I T.A.'d"
         }
     ]
 }

@@ -1,6 +1,6 @@
 {
     "title": "Sociology, B.A.",
-    "description": "4.15 GPA, interested in community and other stuff lorem et ipsum etc etc",
+    "description": "4.15 GPA, Honors project intended academic year 2028-2029",
     "bullets": [
         {
             "title": "Coursework",
@@ -27,9 +27,12 @@
             "description": "This is a paper I wrote for Classical Sociological Theory"
         },
         {
-            "type": "image",
-            "src": "sociology.png",
-            "alt": "Sociology"
+            "type": "pdf",
+            "src": "mysociology.pdf",
+            "zoom": 1.5,
+            "page": 5,
+            "alt": "My Sociology",
+            "description": "This is a presentation I gave on my own Sociological perspective, for Classical Sociological Theory"
         },
         {
             "type": "image",
