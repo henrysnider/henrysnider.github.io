@@ -51,54 +51,61 @@ function PDFDocumentViewer({ pdfName, file }: { pdfName: string; file: string })
                 ) : (
                     <h1>{pdfName.replace(/\.pdf$/i, '')}</h1>
                 )}
-                {numPages !== null && (
-                    <div className="pdf-viewer-controls">
-                        <div className="pdf-page-controls" aria-label="PDF page controls">
-                            <button
-                                className="button"
-                                type="button"
-                                onClick={() => setPageNumber((page) => Math.max(1, page - 1))}
-                                disabled={pageNumber <= 1}
-                                aria-label="Previous page"
-                            >
-                                &lt;
-                            </button>
-                            <span aria-live="polite">
-                                Page {pageNumber} of {numPages}
-                            </span>
-                            <button
-                                className="button"
-                                type="button"
-                                onClick={() => setPageNumber((page) => Math.min(numPages, page + 1))}
-                                disabled={pageNumber >= numPages}
-                                aria-label="Next page"
-                            >
-                                &gt;
-                            </button>
-                        </div>
-                        <div className="pdf-zoom-controls" aria-label="PDF zoom controls">
-                            <button
-                                className="button"
-                                type="button"
-                                onClick={() => setZoom((current) => Math.max(50, current - 25))}
-                                disabled={zoom <= 50}
-                                aria-label="Zoom out"
-                            >
-                                −
-                            </button>
-                            <span aria-live="polite">{zoom}%</span>
-                            <button
-                                className="button"
-                                type="button"
-                                onClick={() => setZoom((current) => Math.min(200, current + 25))}
-                                disabled={zoom >= 200}
-                                aria-label="Zoom in"
-                            >
-                                +
-                            </button>
-                        </div>
-                    </div>
-                )}
+                <div className="pdf-viewer-controls">
+                    {numPages !== null && (
+                        <>
+                            <div className="pdf-page-controls" aria-label="PDF page controls">
+                                <button
+                                    className="button"
+                                    type="button"
+                                    onClick={() => setPageNumber((page) => Math.max(1, page - 1))}
+                                    disabled={pageNumber <= 1}
+                                    aria-label="Previous page"
+                                >
+                                    &lt;
+                                </button>
+                                <span aria-live="polite">
+                                    Page {pageNumber} of {numPages}
+                                </span>
+                                <button
+                                    className="button"
+                                    type="button"
+                                    onClick={() =>
+                                        setPageNumber((page) => Math.min(numPages, page + 1))
+                                    }
+                                    disabled={pageNumber >= numPages}
+                                    aria-label="Next page"
+                                >
+                                    &gt;
+                                </button>
+                            </div>
+                            <div className="pdf-zoom-controls" aria-label="PDF zoom controls">
+                                <button
+                                    className="button"
+                                    type="button"
+                                    onClick={() => setZoom((current) => Math.max(50, current - 25))}
+                                    disabled={zoom <= 50}
+                                    aria-label="Zoom out"
+                                >
+                                    −
+                                </button>
+                                <span aria-live="polite">{zoom}%</span>
+                                <button
+                                    className="button"
+                                    type="button"
+                                    onClick={() => setZoom((current) => Math.min(200, current + 25))}
+                                    disabled={zoom >= 200}
+                                    aria-label="Zoom in"
+                                >
+                                    +
+                                </button>
+                            </div>
+                        </>
+                    )}
+                    <a className="button download-button" href={file} download={pdfName}>
+                        &#10515;
+                    </a>
+                </div>
             </div>
             <div className="pdf-document" ref={documentRef}>
                 {error ? (
