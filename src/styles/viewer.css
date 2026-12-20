@@ -1,0 +1,85 @@
+.pdf-viewer {
+    top: var(--header-height);
+    box-sizing: border-box;
+    min-height: calc(100vh - var(--header-height));
+    height: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.pdf-viewer-toolbar {
+    width: min(100%, 900px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.pdf-description {
+    display: block;
+    width: min(100%, 900px);
+    font-size: var(--txt-small);
+    text-align: center;
+}
+
+.pdf-viewer-toolbar h1 {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: var(--txt-small);
+}
+
+.pdf-page-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    white-space: nowrap;
+}
+
+.pdf-viewer-controls,
+.pdf-zoom-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.pdf-page-controls button,
+.pdf-zoom-controls button {
+    padding: 0.4rem 0.7rem;
+    cursor: pointer;
+}
+
+.pdf-page-controls button:disabled,
+.pdf-zoom-controls button:disabled {
+    cursor: not-allowed;
+}
+
+.pdf-document {
+    width: min(100%, 900px);
+    display: flex;
+    justify-content: center;
+    overflow: auto;
+}
+
+.pdf-document .react-pdf__Page canvas {
+    display: block;
+    height: auto !important;
+}
+
+@media (max-width: 600px) {
+    .pdf-viewer-toolbar {
+        flex-direction: column;
+    }
+
+    .pdf-viewer-toolbar h1 {
+        margin: 0;
+    }
+
+    .pdf-viewer-controls {
+        flex-wrap: wrap;
+    }
+}

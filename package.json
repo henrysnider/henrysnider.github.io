@@ -13,6 +13,7 @@
   "dependencies": {
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "react-pdf": "^11.1.0",
     "react-router-dom": "^7.18.5",
     "react-typed": "^2.0.12"
   },
