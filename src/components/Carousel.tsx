@@ -1,5 +1,8 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
+import { Link } from 'react-router-dom';
 import '../styles/carousel.css';
+
+const PDFThumbnail = lazy(() => import('./PDFThumbnail.tsx'));
 
 export type MediaItem = {
     type: string;
@@ -25,13 +28,30 @@ function Carousel({ mediaItems }: { mediaItems: MediaItem[] }) {
                     key={`${media.src}-${index}`}
                     hidden={index !== activeMediaIndex}
                 >
-                    <img
-                        className="image"
-                        src={mediaFiles[`../assets/${media.src}`]}
-                        alt={media.alt}
-                    />
+                    {media.type === 'pdf' ? (
+                        <Suspense fallback={<div className="pdf-preview">Loading preview...</div>}>
+                            <PDFThumbnail
+                                file={mediaFiles[`../assets/${media.src}`]}
+                                title={media.alt}
+                            />
+                        </Suspense>
+                    ) : (
+                        <img
+                            className="image"
+                            src={mediaFiles[`../assets/${media.src}`]}
+                            alt={media.alt}
+                        />
+                    )}
                     <figcaption className="caption">
-                        <h4>{media.alt}</h4>
+                        <h4>
+                            {media.type === 'pdf' ? (
+                                <Link to={`/viewer?pdf=${encodeURIComponent(media.src)}`}>
+                                    {media.alt}
+                                </Link>
+                            ) : (
+                                media.alt
+                            )}
+                        </h4>
                         <p>{media.description}</p>
                     </figcaption>
                 </figure>

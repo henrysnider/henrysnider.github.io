@@ -21,6 +21,12 @@
     ],
     "media": [
         {
+            "type": "pdf",
+            "src": "durkheim.pdf",
+            "alt": "Durkheim and Sociology's Function",
+            "description": "This is a paper I wrote for Classical Sociological Theory"
+        },
+        {
             "type": "image",
             "src": "sociology.png",
             "alt": "Sociology"
