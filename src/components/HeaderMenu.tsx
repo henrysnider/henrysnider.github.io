@@ -7,7 +7,7 @@ function HeaderMenu() {
         <div className="header-nav">
           <a className="header-item header-navitem" href="/">About</a>
           <a className="header-item header-navitem" href="/flashcards">Flashcards</a>
-          <a className="header-item header-navitem" href="/viewer?pdf=resume.pdf">Resumé</a>
+          <a className="header-item header-navitem" href="/viewer?pdf=henrysnider.pdf">Resumé</a>
           <a className="header-item header-navitem" href="/#contact">Contact</a>
         </div>
       </nav>
