@@ -1,19 +1,30 @@
 import '../styles/category.css';
+import { Fragment } from 'react';
+import ShortItem from './ShortItem';
 import Item from './Item';
 
-function Category({ name, items }: { name: string, items: string[] }) {
+function Category({ name, type, items }: { name: string, type?: string, items: string[] }) {
     return (
         <div className="category">
             <h2 className="category-name">{name}</h2>
             <hr className="item-divider category-divider" />
             <div className="category-items">
                 {items.map((url, index) => (
-                    <div key={index}>
-                        <Item url={url} />
-                        {index < items.length - 1 && <hr className="item-divider" />}
-                    </div>
+                    <Fragment key={index}>
+                        {type === "long" ? (
+                            <>
+                                <Item url={url} />
+                                {index < items.length - 1 && <hr className="item-divider" />}
+                            </>
+                        ) : type === "short" ? (
+                            <>
+                                <ShortItem name={url} />
+                                {index < items.length - 1 && <span>{'  \u00B7  '}</span>}
+                            </>
+                        ) : null}
+                    </Fragment>
                 ))}
-            <hr className="item-divider category-divider" />
+                <hr className="item-divider category-divider" />
             </div>
         </div>
     );

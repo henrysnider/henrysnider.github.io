@@ -14,13 +14,14 @@ function Home() {
           backDelay={1000}
           loop={true}
           showCursor={true}
-//          onComplete={(self) => self.cursor.remove()}
+        //          onComplete={(self) => self.cursor.remove()}
         />
         <span className="centerText-line">
-          I'm a Computer Science and Sociology double major, with a minor in Spanish and Hispanic Studies.<br/><br/> I'm passionate about software development, community, and the intersection between technology and the lives of individuals.
+          I'm passionate about software development, community, and the intersection between technology and the lives of individuals.
         </span>
 
-        <Category name="ACADEMICS" items={["sociology", "computerscience", "spanish"]} />
+        <Category name="Academics" type="long" items={["sociology", "computerscience", "spanish"]} />
+        <Category name="Interests" type="short" items={["Debate", "Lifting", "Reading", "Language", "Cooking", "Technical Theater"]} />
       </div>
     </main>
   );
