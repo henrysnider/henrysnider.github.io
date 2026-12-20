@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, Fragment } from 'react';
 import '../styles/home.css';
 import type {MediaItem} from './Carousel.tsx';
 import Carousel from './Carousel.tsx';
@@ -60,7 +60,7 @@ function Item({ url }: { url: string }) {
                     <div className="item-component item-bullets">
                         
                         {item.bullets.map((bullet, index) => (
-                            <>
+                            <Fragment key={index}>
                             <span>
                                 {bullet.title && <strong className="bullet-title">{bullet.title}</strong>}
                                 {bullet.bullets && (
@@ -72,7 +72,7 @@ function Item({ url }: { url: string }) {
                                 )}
                             </span>
                             {index < item.bullets.length - 1 && <br />}
-                            </>
+                            </Fragment>
                         ))}
                     </div>
                     {mediaItems.length > 0 && (
