@@ -21,7 +21,7 @@ function Home() {
         </span>
 
         <Category name="Academics" type="long" items={["sociology", "computerscience", "spanish"]} />
-        <Category name="Key Extracurriculars" type="long" items={["debate", "lifting", "ca"]} />
+        <Category name="Key Extracurriculars" type="long" items={["debate", "lifting"]} />
         <Category name="Interests" type="short" items={["Reading", "Language", "Cooking", "Technical Theater"]} />
         <br />
         <Category name="Contact" type="short" items={["Email", "LinkedIn", "GitHub"]} />
