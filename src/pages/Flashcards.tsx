@@ -199,7 +199,7 @@ function Flashcards() {
             </label>
           )}
           <p id="filePrompt" className="flashcards-file-prompt">Files (.txt is easiest) should have one card per line, front & back separated by a tilde (~).{'\n'}
-            <a href="https://github.com/henrysnider/henrysnider.github.io/blob/main/src/assets/flashcardFiles/Research%20Methods%20Midterm%201.txt" target="_blank">Example</a>
+            <a href="/flashcards/cards/Research Methods Midterm 1.txt" download>Example</a>
           </p>
         </section>
 
