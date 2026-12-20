@@ -7,7 +7,7 @@ function Category({ name, type, items }: { name: string, type?: string, items: s
     return (
         <div className="category">
             <h2 className="category-name" id={name.toLowerCase()}>{name}</h2>
-            <hr className="item-divider category-divider" />
+            {type === "long" && <hr className="item-divider category-divider" />}
             <div className="category-items">
                 {items.map((url, index) => (
                     <Fragment key={index}>
@@ -24,7 +24,7 @@ function Category({ name, type, items }: { name: string, type?: string, items: s
                         ) : null}
                     </Fragment>
                 ))}
-                <hr className="item-divider category-divider" />
+                {type === "long" && <hr className="item-divider category-divider" />}
             </div>
         </div>
     );
