@@ -2,6 +2,7 @@
   top: 0%;
   left: 0%;
   position: absolute;
+  z-index: 1;
   width: 100%;
   height: var(--header-height);
   display: flex;
@@ -36,4 +37,44 @@
 
 .header-title {
   font-size: var(--txt-large);
+}
+
+.header-menu-toggle {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .header-title {
+    font-size: var(--txt-small);
+  }
+
+  .header-menu-toggle {
+    display: block;
+    margin-left: auto;
+    padding-inline: 1rem;
+    border: 0;
+    background: transparent;
+    color: var(--header-text);
+    font: bold var(--txt-small) var(--font);
+    cursor: pointer;
+  }
+
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    height: auto;
+    flex-direction: column;
+    background-color: var(--secondary);
+    border: var(--border-width) solid var(--accent);
+  }
+
+  .header-nav-open {
+    display: flex;
+  }
+
+  .header-navitem {
+    padding: 0.5rem 1rem;
+  }
 }
