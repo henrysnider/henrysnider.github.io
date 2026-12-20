@@ -1,17 +1,9 @@
 import { lazy, Suspense, useState } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/carousel.css';
+import type { MediaData } from '../data/Types.tsx';
 
 const PDFThumbnail = lazy(() => import('./PDFThumbnail.tsx'));
-
-export type MediaItem = {
-    type: string;
-    src: string;
-    alt: string;
-    description: string;
-    zoom?: number;
-    page?: number;
-};
 
 const mediaFiles = import.meta.glob<string>('../assets/*', {
     eager: true,
@@ -19,7 +11,7 @@ const mediaFiles = import.meta.glob<string>('../assets/*', {
     import: 'default',
 });
 
-function Carousel({ mediaItems }: { mediaItems: MediaItem[] }) {
+function Carousel({ mediaItems }: { mediaItems: MediaData[] }) {
     const [activeMediaIndex, setActiveMediaIndex] = useState(0);
 
     return (

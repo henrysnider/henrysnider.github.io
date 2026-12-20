@@ -1,17 +1,8 @@
 import { useEffect, useState, Fragment } from 'react';
 import '../styles/home.css';
-import type {MediaItem} from './Carousel.tsx';
+import type { ItemData } from '../data/Types.tsx';
 import Carousel from './Carousel.tsx';
 
-type ItemData = {
-    title: string;
-    description: string;
-    bullets: {
-        title?: string;
-        bullets?: string[];
-    }[];
-    media?: MediaItem[];
-};
 
 const itemFiles = import.meta.glob<{ default: ItemData }>('../data/items/*.json');
 

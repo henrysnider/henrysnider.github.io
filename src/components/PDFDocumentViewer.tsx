@@ -1,15 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { Document, Page, pdfjs } from 'react-pdf';
 
+import type { PDFMetadata } from '../data/Types.tsx';
+
 pdfjs.GlobalWorkerOptions.workerSrc = new URL(
     'pdfjs-dist/build/pdf.worker.min.mjs',
     import.meta.url,
 ).toString();
-
-type PDFMetadata = {
-    title: string;
-    description: string
-};
 
 const pdfMetadataFiles = import.meta.glob<PDFMetadata>('../data/pdfmeta/*.json', {
     eager: true,

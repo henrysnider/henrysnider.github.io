@@ -1,9 +1,5 @@
 import '../styles/category.css';
-
-type ShortItemData = {
-    href: string;
-    tooltip: string;
-};
+import type { ShortItemData } from '../data/Types.tsx';
 
 const shortItemFiles = import.meta.glob<ShortItemData>('../data/short-items/*.json', {
     eager: true,
@@ -11,7 +7,7 @@ const shortItemFiles = import.meta.glob<ShortItemData>('../data/short-items/*.js
 });
 
 function ShortItem({ url }: { url: string }) {
-    const item = shortItemFiles[`../short-items/${url.toLowerCase()}.json`];
+    const item = shortItemFiles[`../data/short-items/${url.toLowerCase()}.json`];
 
     return (
         <span className="short-item">
