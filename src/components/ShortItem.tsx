@@ -5,7 +5,7 @@ type ShortItemData = {
     tooltip: string;
 };
 
-const shortItemFiles = import.meta.glob<ShortItemData>('../short-items/*.json', {
+const shortItemFiles = import.meta.glob<ShortItemData>('../data/short-items/*.json', {
     eager: true,
     import: 'default',
 });

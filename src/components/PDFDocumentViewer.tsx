@@ -11,7 +11,7 @@ type PDFMetadata = {
     description: string
 };
 
-const pdfMetadataFiles = import.meta.glob<PDFMetadata>('../pdfdata/*.json', {
+const pdfMetadataFiles = import.meta.glob<PDFMetadata>('../data/pdfmeta/*.json', {
     eager: true,
     import: 'default',
 });
@@ -24,7 +24,7 @@ function PDFDocumentViewer({ pdfName, file }: { pdfName: string; file: string })
     const [error, setError] = useState<string | null>(null);
     const documentRef = useRef<HTMLDivElement>(null);
     const metadataName = pdfName.replace(/\.pdf$/i, '');
-    const metadata = pdfMetadataFiles[`../pdfdata/${metadataName}.json`];
+    const metadata = pdfMetadataFiles[`../data/pdfmeta/${metadataName}.json`];
 
     useEffect(() => {
         const element = documentRef.current;

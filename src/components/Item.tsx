@@ -13,7 +13,7 @@ type ItemData = {
     media?: MediaItem[];
 };
 
-const itemFiles = import.meta.glob<{ default: ItemData }>('../items/*.json');
+const itemFiles = import.meta.glob<{ default: ItemData }>('../data/items/*.json');
 
 function Item({ url }: { url: string }) {
     const [item, setItem] = useState<ItemData | null>(null);
@@ -21,7 +21,7 @@ function Item({ url }: { url: string }) {
 
     useEffect(() => {
         let cancelled = false;
-        const loadItem = itemFiles[`../items/${url}.json`];
+        const loadItem = itemFiles[`../data/items/${url}.json`];
 
         if (!loadItem) {
             setError(`No item data found for "${url}".`);
