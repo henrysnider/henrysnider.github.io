@@ -18,7 +18,7 @@ function Category({ name, type, items }: { name: string, type?: string, items: s
                             </>
                         ) : type === "short" ? (
                             <>
-                                <ShortItem name={url} />
+                                <ShortItem url={url} />
                                 {index < items.length - 1 && <span>{'  \u00B7  '}</span>}
                             </>
                         ) : null}
