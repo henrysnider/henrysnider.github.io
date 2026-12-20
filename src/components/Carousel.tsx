@@ -9,6 +9,8 @@ export type MediaItem = {
     src: string;
     alt: string;
     description: string;
+    zoom?: number;
+    page?: number;
 };
 
 const mediaFiles = import.meta.glob<string>('../assets/*', {
@@ -33,6 +35,8 @@ function Carousel({ mediaItems }: { mediaItems: MediaItem[] }) {
                             <PDFThumbnail
                                 file={mediaFiles[`../assets/${media.src}`]}
                                 title={media.alt}
+                                zoom={media.zoom}
+                                pageNumber={media.page}
                             />
                         </Suspense>
                     ) : (

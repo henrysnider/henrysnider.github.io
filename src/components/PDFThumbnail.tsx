@@ -6,7 +6,17 @@ pdfjs.GlobalWorkerOptions.workerSrc = new URL(
     import.meta.url,
 ).toString();
 
-function PDFThumbnail({ file, title }: { file: string; title: string }) {
+function PDFThumbnail({
+    file,
+    title,
+    zoom = 2.5,
+    pageNumber = 1,
+}: {
+    file: string;
+    title: string;
+    zoom?: number;
+    pageNumber?: number;
+}) {
     const [frame, setFrame] = useState({ width: 0, height: 0 });
     const [pageSize, setPageSize] = useState<{ width: number; height: number } | null>(null);
     const [error, setError] = useState<string | null>(null);
@@ -65,9 +75,9 @@ function PDFThumbnail({ file, title }: { file: string; title: string }) {
                 >
                     {pageWidth > 0 && (
                         <Page
-                            pageNumber={1}
+                            pageNumber={pageNumber}
                             width={Math.floor(pageWidth)}
-                            scale={2.5}
+                            scale={zoom}
                             renderTextLayer={false}
                             renderAnnotationLayer={false}
                         />
