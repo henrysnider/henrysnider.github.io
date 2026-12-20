@@ -40,7 +40,7 @@ function Carousel({ mediaItems }: { mediaItems: MediaItem[] }) {
                 <>
                     <button
                         aria-label="Previous photo"
-                        className="arrow previous"
+                        className="button previous"
                         onClick={() => setActiveMediaIndex((index : number) =>
                             (index - 1 + mediaItems.length) % mediaItems.length
                         )}
@@ -50,7 +50,7 @@ function Carousel({ mediaItems }: { mediaItems: MediaItem[] }) {
                     </button>
                     <button
                         aria-label="Next photo"
-                        className="arrow next"
+                        className="button next"
                         onClick={() => setActiveMediaIndex((index : number) =>
                             (index + 1) % mediaItems.length
                         )}

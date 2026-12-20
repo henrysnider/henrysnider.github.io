@@ -38,24 +38,16 @@
     font-size: var(--txt-small);
 }
 
-.arrow {
+.carousel .button {
     position: absolute;
     top: 40%;
-    border: 0;
-    border-radius: 30%;
     padding: 0.5rem 0.7rem;
-    background: color-mix(in srgb, var(--secondary) 85%, transparent);
-    color: var(--header-text);
-    border-color: var(--text);
-    border-width: 1px;
-    border-style: solid;
-    cursor: pointer;
 }
 
-.previous {
+.carousel .previous {
     left: 0.5rem;
 }
 
-.next {
+.carousel .next {
     right: 0.5rem;
 }
