@@ -21,7 +21,9 @@ function Home() {
         </span>
 
         <Category name="Academics" type="long" items={["sociology", "computerscience", "spanish"]} />
-        <Category name="Interests" type="short" items={["Debate", "Lifting", "Reading", "Language", "Cooking", "Technical Theater"]} />
+        <Category name="Extracurriculars" type="long" items={["debate", "sideprojects", "lifting"]} />
+        <Category name="Interests" type="short" items={["Reading", "Language", "Cooking", "Technical Theater"]} />
+        <Category name="Contact" type="short" items={["Email", "LinkedIn", "GitHub"]} />
       </div>
     </main>
   );
