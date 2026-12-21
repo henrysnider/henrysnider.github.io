@@ -7,13 +7,13 @@
             "bullets": [
                 "Software Development",
                 "Computer Architecture",
-                "Intermediate Programming"
+                "Computer Networks & Distributed Processes"
             ]
         },
         {
             "title": "Tools",
             "bullets": [
-                "Java, JavaScript, TypeScript",
+                "Java, Java/TypeScript, Bash",
                 "JUnit, JavaFX, NodeJS, React, Vite",
                 "Git & GitHub",
                 "VSCode, Eclipse"
