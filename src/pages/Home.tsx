@@ -22,9 +22,9 @@ function Home() {
 
         <Category name="What I'm Up To" type="long" items={["sociology", "computerscience", "spanish", "debate"]} />
         {/* <Category name="Key Extracurriculars" type="long" items={["debate", "lifting"]} /> */}
-        <Category name="Interests" type="short" items={["Reading", "Language", "Cooking", "Technical Theater"]} />
+        <Category name="Interests" type="short" items={["Reading", "Language", "Cooking", "Weightlifting"]} />
         <br />
-        <Category name="Contact" type="short" items={["Email", "LinkedIn", "GitHub"]} />
+        <Category name="Contact" type="short" items={["thehenrysnider (at) gmail.com", "LinkedIn", "GitHub"]} />
         <br />
       </div>
     </main>

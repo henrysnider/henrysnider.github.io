@@ -18,8 +18,8 @@ function HeaderMenu() {
         </button>
         <div id="header-navigation" className={`header-nav${isOpen ? ' header-nav-open' : ''}`}>
           <a className="header-item header-navitem" href="/">About</a>
-          <a className="header-item header-navitem" href="/flashcards">Flashcards</a>
-          <a className="header-item header-navitem" href="/viewer?pdf=henrysnider.pdf">Resumé</a>
+          {/*<a className="header-item header-navitem" href="/flashcards">Flashcards</a> */}
+          <a className="header-item header-navitem" href="/viewer?pdf=Henry%20Snider.pdf">Resumé</a>
           <a className="header-item header-navitem" href="/#contact">Contact</a>
         </div>
       </nav>
