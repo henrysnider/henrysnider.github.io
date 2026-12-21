@@ -25,7 +25,7 @@
             "type": "image",
             "src": "cpu.png",
             "alt": "CPU",
-            "description": "An ARM CPU I made for my Computer Architecture class"
+            "description": "An ARM CPU I made in Logisim for my Computer Architecture class"
         }
     ]
 }
