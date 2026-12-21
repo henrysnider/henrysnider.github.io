@@ -1,0 +1,21 @@
+{
+    "title": "Weight Training",
+    "bullets": [
+        {
+            "title": "Quick Stats",
+            "bullets": [
+                "Lifting since 2021",
+                "~2 hours/lift, 6 lifts/week",
+                "15 prepped meals/week"
+            ]
+        },
+        {
+            "title": "Personal Records",
+            "bullets": [
+                "Squat: 295lbs x 10 Reps",
+                "Bench Press: 225 x 9",
+                "Romanian Deadlift: 345 x 12"
+            ]
+        }
+    ]
+}

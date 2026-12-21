@@ -1,0 +1,38 @@
+{
+    "title": "Sociology B.A.",
+    "description": "4.0 GPA, Honors project intended academic year 2028-2029",
+    "bullets": [
+        {
+            "title": "Coursework",
+            "bullets": [
+                "Data Analysis (A+)",
+                "Research Methods (A)",
+                "Classical Soc. Theory (A+)"
+            ]
+        },
+        {
+            "title": "Interests",
+            "bullets": [
+                "Community",
+                "3rd Spaces",
+                "Qualitative Research"
+            ]
+        }
+    ],
+    "media": [
+        {
+            "type": "pdf",
+            "src": "durkheim.pdf",
+            "alt": "Durkheim and Sociology's Function",
+            "description": "A paper I wrote for Classical Sociological Theory"
+        },
+        {
+            "type": "pdf",
+            "src": "mysociology.pdf",
+            "zoom": 1.5,
+            "page": 5,
+            "alt": "My Sociology",
+            "description": "A presentation I gave for Classical Sociological Theory"
+        }
+    ]
+}

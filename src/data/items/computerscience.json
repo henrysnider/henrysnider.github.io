@@ -1,0 +1,31 @@
+{
+    "title": "Computer Science B.A.",
+    "description": "4.15 GPA",
+    "bullets": [
+        {
+            "title": "Coursework",
+            "bullets": [
+                "Software Development (I.P.)",
+                "Computer Architecture (A)",
+                "Intermediate Programming (A+)"
+            ]
+        },
+        {
+            "title": "Tools",
+            "bullets": [
+                "Java, JavaScript, TypeScript",
+                "JUnit, JavaFX, NodeJS, React, Vite",
+                "Git & GitHub",
+                "VSCode, Eclipse"
+            ]
+        }
+    ],
+    "media": [
+        {
+            "type": "image",
+            "src": "cpu.png",
+            "alt": "CPU",
+            "description": "An ARM CPU I made for my Computer Architecture class"
+        }
+    ]
+}

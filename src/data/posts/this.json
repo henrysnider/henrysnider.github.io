@@ -1,0 +1,17 @@
+{
+    "title": "About This Website",
+    "snapshot": {
+        "type": "image",
+        "src": "files.png",
+        "alt": "This Website",
+        "zoom": 0.7
+    },
+    "media": [
+        {
+
+        }
+    ],
+    "text": [
+        
+    ]
+}

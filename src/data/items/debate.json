@@ -1,0 +1,38 @@
+{
+    "title": "Debate",
+    "description": "My time on the HWS B.P. Debate Team",
+    "bullets": [
+        {
+            "title": "Honors",
+            "bullets": [
+                "Rookie Champion, Cornell Novice Nationals '26",
+                "Semifinalist, Middlebury Inter-Varsity Tournament '26",
+                "4th Novice Speaker, Colgate Open Tournament '26"
+            ]   
+        },
+        {
+            "title": "Positions Held",
+            "bullets": [
+                "Secretary, '25-'26",
+                "Treasurer, '26-'27"
+            ]
+        }
+    ],
+    "media": [
+        {
+            "type": "image",
+            "src": "team-cornell.jpg",
+            "alt": "The Team at Cornell '26"
+        },
+        {
+            "type": "image",
+            "src": "team-colgate.jpg",
+            "alt": "The Team at Colgate '26"
+        },
+        {
+            "type": "image",
+            "src": "mcgill.jpg",
+            "alt": "My partner Martin and I prepping for a round at McGill '26"
+        }
+    ]
+}
