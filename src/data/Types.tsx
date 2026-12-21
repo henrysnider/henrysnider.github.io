@@ -1,10 +1,15 @@
-export type MediaData = {
-    type: "image" | "pdf" | "project"; 
+export type MediaAssetData = {
+    type: "image" | "pdf";
     src: string;
     alt: string;
     description: string;
     zoom?: number;
     page?: number;
+};
+
+export type MediaData = MediaAssetData | {
+    type: "post";
+    src: string;
 };
 
 export type ShortItemData = {
@@ -26,3 +31,10 @@ export type PDFMetadata = {
     title: string;
     description: string
 };
+
+export type PostData = {
+    title: string;
+    snapshot: MediaAssetData;
+    media?: MediaData[];
+    text: string[];
+}
