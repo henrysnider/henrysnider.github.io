@@ -28,6 +28,7 @@
         },
         {
             "type": "pdf",
+            "zoom": 2.5,
             "src": "Seville Cultural.pdf",
             "alt": "Seville Cultural Essay",
             "description": "I applied to study abroad in Seville, Spain with this essay"

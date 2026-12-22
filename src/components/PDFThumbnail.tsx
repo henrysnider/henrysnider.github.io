@@ -9,7 +9,7 @@ pdfjs.GlobalWorkerOptions.workerSrc = new URL(
 function PDFThumbnail({
     file,
     title,
-    zoom = 2.5,
+    zoom = 1,
     pageNumber = 1,
 }: {
     file: string;

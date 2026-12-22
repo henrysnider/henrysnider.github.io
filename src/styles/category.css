@@ -16,7 +16,7 @@
     gap: 1%;
     padding-right: 2%;
     box-sizing: border-box;
-    height: 50vh;
+    min-height: 50vh;
 }
 
 .item-divider {
@@ -32,7 +32,7 @@
 
 .item-component {
     flex: 1 1 0;
-    height: 100%;
+    height: auto;
     min-width: 0;
     display: block;
 }
@@ -40,7 +40,7 @@
 .item > .carousel {
     align-self: stretch;
     flex: 0 1 40%;
-    height: 100%;
+    height: auto;
     min-width: 0;
     width: auto;
 }
@@ -78,7 +78,7 @@
     padding-left: 1em;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 850px) {
     .item {
         height: auto;
         flex-direction: column;
